@@ -19,8 +19,6 @@ namespace MyMapper.UnitTests.Mappers
         Task<Response3> MapAsync(Response1 response1);
 
         Task MapAsync(Response1 response1, Response3 response3);
-
-        Task<Fund3> MapAsync(Fund1 fund1);
     }
 
     public class ResponseMapper : IResponseMapper
