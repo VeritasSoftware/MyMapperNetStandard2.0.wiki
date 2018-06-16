@@ -2,6 +2,7 @@ MyMapper framework provides extensions for mapping.
 
 Below is a mapper built using MyMapper extensions.
 
+```cs
 namespace MyMapper.UnitTests.Mappers
 {
    using System;
@@ -91,3 +92,4 @@ namespace MyMapper.UnitTests.Mappers
         }
     }
 }
+```
