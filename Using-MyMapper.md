@@ -1,6 +1,6 @@
 Below is a sample mapper built using the MyMapper framework:
 
-
+```cs
 using System.Diagnostics;
 
 namespace MyMapper.UnitTests.Mappers
@@ -237,3 +237,4 @@ namespace MyMapper.UnitTests.Mappers
         }
     }
 }
+```
